@@ -1,5 +1,46 @@
 [
   {
+    "name": "星神誇父",
+    "rank": "無双",
+    "type": "盾",
+    "slot": "1",
+    "slotName": "戦闘",
+    "skillName": "逐日飛歩",
+    "badges": [
+      {"class": "badge-attack", "text": "攻撃"},
+      {"class": "badge-defense", "text": "軽減"},
+      {"class": "badge-special", "text": "奪日の印/通常攻撃変更"}
+    ],
+    "category": "攻撃 軽減 特殊",
+    "detail": "40%発動: 敵に200%ダメ / 生存中の全敵に「奪日の印」(ダメ軽減-15%、25%で名士技を通常攻撃に変更、非変更時はスキル後100%追撃。3ターン持続)"
+  },
+  {
+    "name": "星神誇父",
+    "rank": "無双",
+    "type": "盾",
+    "slot": "2",
+    "slotName": "生産",
+    "skillName": "中州達人",
+    "badges": [
+      {"class": "badge-produce", "text": "生産"}
+    ],
+    "category": "生産",
+    "detail": "名士を中州編のいずれかの建築に任命すると、その建築の資源生産速度+40%"
+  },
+  {
+    "name": "星神誇父",
+    "rank": "無双",
+    "type": "盾",
+    "slot": "3",
+    "slotName": "パッシブ",
+    "skillName": "烈日の行者",
+    "badges": [
+      {"class": "badge-defense", "text": "被ダメ軽減"}
+    ],
+    "category": "軽減",
+    "detail": "自身より品質の低い名士からスキルダメージを受けた時、受けるすべてのダメージ-15%"
+  },
+  {
     "name": "劉備",
     "rank": "無双",
     "type": "盾",
