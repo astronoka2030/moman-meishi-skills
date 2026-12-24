@@ -1,5 +1,61 @@
 [
   {
+    "name": "劉邦",
+    "rank": "無双",
+    "type": "騎",
+    "slot": "1",
+    "slotName": "戦闘",
+    "skillName": "大風起つ",
+    "badges": [
+      {
+        "class": "badge-attack",
+        "text": "攻撃"
+      },
+      {
+        "class": "badge-buff",
+        "text": "追加行動/バフ"
+      },
+      {
+        "class": "badge-defense",
+        "text": "軽減"
+      }
+    ],
+    "category": "攻撃 バフ 軽減",
+    "detail": "40%発動: 敵に200%ダメ / 味方実力上位1〜3名に「封侯」(スキル使用回数+1、追加行動ダメ+20%、行動後解除。封侯1人ごとに味方ダメ軽減+20%、3ターン持続)"
+  },
+  {
+    "name": "劉邦",
+    "rank": "無双",
+    "type": "騎",
+    "slot": "2",
+    "slotName": "生産",
+    "skillName": "火器の達人",
+    "badges": [
+      {
+        "class": "badge-produce",
+        "text": "生産"
+      }
+    ],
+    "category": "生産",
+    "detail": "名士を火器屋に任命すると、その建築の資源生産速度+40%"
+  },
+  {
+    "name": "劉邦",
+    "rank": "無双",
+    "type": "騎",
+    "slot": "3",
+    "slotName": "パッシブ",
+    "skillName": "適材適所",
+    "badges": [
+      {
+        "class": "badge-buff",
+        "text": "ダメバフ/軽減"
+      }
+    ],
+    "category": "バフ 軽減",
+    "detail": "証を持つ名士1人ごとに、味方のダメバフ+1%、ダメ軽減+1%"
+  },
+  {
     "name": "朱元璋",
     "rank": "無双",
     "type": "槍",
