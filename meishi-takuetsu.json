@@ -1,5 +1,37 @@
 [
   {
+    "name": "創世盤古",
+    "rank": "卓越",
+    "type": "槍",
+    "slot": "1",
+    "slotName": "戦闘",
+    "skillName": "巨霊怒斬",
+    "badges": [
+      {
+        "class": "badge-attack",
+        "text": "攻撃・追撃"
+      }
+    ],
+    "category": "攻撃",
+    "detail": "(※最大レベル時) 25%発動: 敵に260%ダメ / 敵名士を3人以上戦闘不能にした場合、さらに1回220%の追撃ダメ"
+  },
+  {
+    "name": "創世盤古",
+    "rank": "卓越",
+    "type": "槍",
+    "slot": "2",
+    "slotName": "生産",
+    "skillName": "栽培の達人",
+    "badges": [
+      {
+        "class": "badge-produce",
+        "text": "生産"
+      }
+    ],
+    "category": "生産",
+    "detail": "(※最大レベル時) 名士を農園に任命すると、その建築の資源生産速度+92%"
+  },
+  {
     "name": "星神夸父",
     "rank": "卓越",
     "type": "盾",
@@ -7,8 +39,14 @@
     "slotName": "戦闘",
     "skillName": "投技為林",
     "badges": [
-      {"class": "badge-attack", "text": "攻撃"},
-      {"class": "badge-special", "text": "印付与/通常攻撃変化"}
+      {
+        "class": "badge-attack",
+        "text": "攻撃"
+      },
+      {
+        "class": "badge-special",
+        "text": "印付与/通常攻撃変化"
+      }
     ],
     "category": "攻撃 特殊",
     "detail": "(※最大レベル時) 20%発動: 敵に260%ダメ / 100%で敵6〜9人に「春日の印」付与 (印2ターン持続)"
@@ -21,7 +59,10 @@
     "slotName": "生産",
     "skillName": "採石の達人",
     "badges": [
-      {"class": "badge-produce", "text": "生産"}
+      {
+        "class": "badge-produce",
+        "text": "生産"
+      }
     ],
     "category": "生産",
     "detail": "(※最大レベル時) 採石場任命時、資源生産速度 +92%"
@@ -34,8 +75,14 @@
     "slotName": "戦闘",
     "skillName": "美女の怒り",
     "badges": [
-      {"class": "badge-attack", "text": "攻撃"},
-      {"class": "badge-buff", "text": "バフ"}
+      {
+        "class": "badge-attack",
+        "text": "攻撃"
+      },
+      {
+        "class": "badge-buff",
+        "text": "バフ"
+      }
     ],
     "category": "攻撃 バフ",
     "detail": "25%発動: 敵に140%ダメージ / 合計攻撃力 +10% (2ターン持続)"
@@ -48,7 +95,10 @@
     "slotName": "生産",
     "skillName": "石炭採掘の達人",
     "badges": [
-      {"class": "badge-produce", "text": "生産"}
+      {
+        "class": "badge-produce",
+        "text": "生産"
+      }
     ],
     "category": "生産",
     "detail": "炭鉱任命時、資源生産速度 +20%"
@@ -61,8 +111,14 @@
     "slotName": "戦闘",
     "skillName": "燃焼",
     "badges": [
-      {"class": "badge-attack", "text": "攻撃"},
-      {"class": "badge-buff", "text": "バフ"}
+      {
+        "class": "badge-attack",
+        "text": "攻撃"
+      },
+      {
+        "class": "badge-buff",
+        "text": "バフ"
+      }
     ],
     "category": "攻撃 バフ",
     "detail": "25%発動: 敵に140%ダメージ / 味方のダメージバフ +10% (2ターン持続)"
@@ -75,7 +131,10 @@
     "slotName": "生産",
     "skillName": "伐採の達人",
     "badges": [
-      {"class": "badge-produce", "text": "生産"}
+      {
+        "class": "badge-produce",
+        "text": "生産"
+      }
     ],
     "category": "生産",
     "detail": "伐採場任命時、資源生産速度 +20%"
@@ -88,8 +147,14 @@
     "slotName": "戦闘",
     "skillName": "巨斧斬り",
     "badges": [
-      {"class": "badge-attack", "text": "攻撃"},
-      {"class": "badge-buff", "text": "バフ"}
+      {
+        "class": "badge-attack",
+        "text": "攻撃"
+      },
+      {
+        "class": "badge-buff",
+        "text": "バフ"
+      }
     ],
     "category": "攻撃 バフ",
     "detail": "25%発動: 敵に160%ダメージ / 味方のダメージバフ +20% (3ターン持続)"
@@ -102,7 +167,10 @@
     "slotName": "生産",
     "skillName": "製鉄の達人",
     "badges": [
-      {"class": "badge-produce", "text": "生産"}
+      {
+        "class": "badge-produce",
+        "text": "生産"
+      }
     ],
     "category": "生産",
     "detail": "製鉄所任命時、資源生産速度 +20%"
@@ -115,8 +183,14 @@
     "slotName": "戦闘",
     "skillName": "大鍋落とし",
     "badges": [
-      {"class": "badge-attack", "text": "攻撃"},
-      {"class": "badge-defense", "text": "軽減"}
+      {
+        "class": "badge-attack",
+        "text": "攻撃"
+      },
+      {
+        "class": "badge-defense",
+        "text": "軽減"
+      }
     ],
     "category": "攻撃 軽減",
     "detail": "25%発動: 敵に140%ダメージ / 味方のダメージ軽減 +10% (2ターン持続)"
@@ -129,7 +203,10 @@
     "slotName": "生産",
     "skillName": "醸造の達人",
     "badges": [
-      {"class": "badge-produce", "text": "生産"}
+      {
+        "class": "badge-produce",
+        "text": "生産"
+      }
     ],
     "category": "生産",
     "detail": "酒坊任命時、資源生産速度 +20%"
@@ -142,8 +219,14 @@
     "slotName": "戦闘",
     "skillName": "毒草攻撃",
     "badges": [
-      {"class": "badge-attack", "text": "攻撃"},
-      {"class": "badge-buff", "text": "ダメバフ"}
+      {
+        "class": "badge-attack",
+        "text": "攻撃"
+      },
+      {
+        "class": "badge-buff",
+        "text": "ダメバフ"
+      }
     ],
     "category": "攻撃 バフ",
     "detail": "25%発動。攻撃力140%ダメ / 50%でダメバフ+30%"
@@ -156,7 +239,10 @@
     "slotName": "生産",
     "skillName": "農業の達人",
     "badges": [
-      {"class": "badge-produce", "text": "生産"}
+      {
+        "class": "badge-produce",
+        "text": "生産"
+      }
     ],
     "category": "生産",
     "detail": "名士を農場に任命すると、その建築の資源生産速度+20%"
@@ -169,8 +255,14 @@
     "slotName": "戦闘",
     "skillName": "焚書",
     "badges": [
-      {"class": "badge-attack", "text": "攻撃"},
-      {"class": "badge-buff", "text": "全体攻撃バフ"}
+      {
+        "class": "badge-attack",
+        "text": "攻撃"
+      },
+      {
+        "class": "badge-buff",
+        "text": "全体攻撃バフ"
+      }
     ],
     "category": "攻撃 バフ",
     "detail": "25%発動。攻撃力140%ダメ / 味方攻撃力+10%(2ターン持続)"
@@ -183,7 +275,10 @@
     "slotName": "生産",
     "skillName": "製鉄の達人",
     "badges": [
-      {"class": "badge-produce", "text": "生産"}
+      {
+        "class": "badge-produce",
+        "text": "生産"
+      }
     ],
     "category": "生産",
     "detail": "名士を製鉄所に任命すると、その建築の資源生産速度+20%"
@@ -196,8 +291,14 @@
     "slotName": "戦闘",
     "skillName": "天に代わってお仕置きだ",
     "badges": [
-      {"class": "badge-attack", "text": "攻撃"},
-      {"class": "badge-buff", "text": "ダメバフ/攻撃バフ"}
+      {
+        "class": "badge-attack",
+        "text": "攻撃"
+      },
+      {
+        "class": "badge-buff",
+        "text": "ダメバフ/攻撃バフ"
+      }
     ],
     "category": "攻撃 バフ",
     "detail": "25%発動。攻撃力の140%ダメ / 味方のダメバフ+5% / 攻撃力+5%(3ターン持続)"
@@ -210,7 +311,10 @@
     "slotName": "生産",
     "skillName": "石炭採掘の達人",
     "badges": [
-      {"class": "badge-produce", "text": "生産"}
+      {
+        "class": "badge-produce",
+        "text": "生産"
+      }
     ],
     "category": "生産",
     "detail": "名士を炭鉱に任命すると、その建築の資源生産速度+20%"
@@ -223,8 +327,14 @@
     "slotName": "戦闘",
     "skillName": "壺割り",
     "badges": [
-      {"class": "badge-attack", "text": "攻撃"},
-      {"class": "badge-buff", "text": "攻撃力デバフ"}
+      {
+        "class": "badge-attack",
+        "text": "攻撃"
+      },
+      {
+        "class": "badge-buff",
+        "text": "攻撃力デバフ"
+      }
     ],
     "category": "攻撃 バフ",
     "detail": "25%発動。攻撃力の140%ダメ / 敵の合計攻撃力-10%(2ターン持続)"
@@ -237,7 +347,10 @@
     "slotName": "生産",
     "skillName": "製銅の達人",
     "badges": [
-      {"class": "badge-produce", "text": "生産"}
+      {
+        "class": "badge-produce",
+        "text": "生産"
+      }
     ],
     "category": "生産",
     "detail": "名士を製銅所に任命すると、その建築の資源生産速度+20%"
@@ -250,8 +363,14 @@
     "slotName": "戦闘",
     "skillName": "激熱警告",
     "badges": [
-      {"class": "badge-attack", "text": "攻撃"},
-      {"class": "badge-buff", "text": "攻撃デバフ"}
+      {
+        "class": "badge-attack",
+        "text": "攻撃"
+      },
+      {
+        "class": "badge-buff",
+        "text": "攻撃デバフ"
+      }
     ],
     "category": "攻撃 バフ",
     "detail": "25%発動。敵に攻撃力の140%ダメ / 50%で敵の次の攻撃-30%。"
@@ -264,7 +383,10 @@
     "slotName": "生産",
     "skillName": "舗装の達人",
     "badges": [
-      {"class": "badge-produce", "text": "生産"}
+      {
+        "class": "badge-produce",
+        "text": "生産"
+      }
     ],
     "category": "生産",
     "detail": "名士を舗装工場に任命すると、その建築の資源生産速度+20%"
@@ -277,8 +399,14 @@
     "slotName": "戦闘",
     "skillName": "高山流水",
     "badges": [
-      {"class": "badge-attack", "text": "攻撃"},
-      {"class": "badge-buff", "text": "ダメバフ"}
+      {
+        "class": "badge-attack",
+        "text": "攻撃"
+      },
+      {
+        "class": "badge-buff",
+        "text": "ダメバフ"
+      }
     ],
     "category": "攻撃 バフ",
     "detail": "25%発動。敵に攻撃力の160%ダメ / 味方ダメバフ+20%(3ターン持続)。"
@@ -291,7 +419,10 @@
     "slotName": "生産",
     "skillName": "紡績の達人",
     "badges": [
-      {"class": "badge-produce", "text": "生産"}
+      {
+        "class": "badge-produce",
+        "text": "生産"
+      }
     ],
     "category": "生産",
     "detail": "名士を織物屋に任命すると、その建築の資源生産速度+20%"
@@ -304,8 +435,14 @@
     "slotName": "戦闘",
     "skillName": "耒耜投げ",
     "badges": [
-      {"class": "badge-attack", "text": "攻撃"},
-      {"class": "badge-special", "text": "HP回復"}
+      {
+        "class": "badge-attack",
+        "text": "攻撃"
+      },
+      {
+        "class": "badge-special",
+        "text": "HP回復"
+      }
     ],
     "category": "攻撃 回復",
     "detail": "25%発動: 敵に140%ダメ / 味方最大HP10%回復"
@@ -318,7 +455,10 @@
     "slotName": "生産",
     "skillName": "採石の達人",
     "badges": [
-      {"class": "badge-produce", "text": "生産"}
+      {
+        "class": "badge-produce",
+        "text": "生産"
+      }
     ],
     "category": "生産",
     "detail": "名士を採石場に任命すると、その建築の資源生産速度+20%"
@@ -331,9 +471,18 @@
     "slotName": "戦闘",
     "skillName": "荊の鞭",
     "badges": [
-      {"class": "badge-attack", "text": "攻撃"},
-      {"class": "badge-special", "text": "HP回復"},
-      {"class": "badge-buff", "text": "ダメバフ"}
+      {
+        "class": "badge-attack",
+        "text": "攻撃"
+      },
+      {
+        "class": "badge-special",
+        "text": "HP回復"
+      },
+      {
+        "class": "badge-buff",
+        "text": "ダメバフ"
+      }
     ],
     "category": "攻撃 回復 バフ",
     "detail": "25%発動: 敵に160%ダメ / 味方最大HP10%回復 / 味方ダメバフ+10% (3ターン持続)"
@@ -346,7 +495,10 @@
     "slotName": "生産",
     "skillName": "銅採掘の達人",
     "badges": [
-      {"class": "badge-produce", "text": "生産"}
+      {
+        "class": "badge-produce",
+        "text": "生産"
+      }
     ],
     "category": "生産",
     "detail": "名士を鉱山場に任命すると、その建築の資源生産速度+20%"
@@ -359,8 +511,14 @@
     "slotName": "戦闘",
     "skillName": "秋の香遊び",
     "badges": [
-      {"class": "badge-attack", "text": "攻撃"},
-      {"class": "badge-defense", "text": "軽減"}
+      {
+        "class": "badge-attack",
+        "text": "攻撃"
+      },
+      {
+        "class": "badge-defense",
+        "text": "軽減"
+      }
     ],
     "category": "攻撃 軽減",
     "detail": "25%発動: 敵に140%ダメ / 自身ダメ軽減+10% (2ターン持続)"
@@ -373,7 +531,10 @@
     "slotName": "生産",
     "skillName": "硝子の達人",
     "badges": [
-      {"class": "badge-produce", "text": "生産"}
+      {
+        "class": "badge-produce",
+        "text": "生産"
+      }
     ],
     "category": "生産",
     "detail": "名士を硝子屋に任命すると、その建築の資源生産速度+20%"
@@ -386,8 +547,14 @@
     "slotName": "戦闘",
     "skillName": "鴻門の宴",
     "badges": [
-      {"class": "badge-attack", "text": "攻撃"},
-      {"class": "badge-defense", "text": "軽減"}
+      {
+        "class": "badge-attack",
+        "text": "攻撃"
+      },
+      {
+        "class": "badge-defense",
+        "text": "軽減"
+      }
     ],
     "category": "攻撃 軽減",
     "detail": "25%発動: 敵に140%ダメ / 味方ダメ軽減+10% (2ターン持続)"
@@ -400,7 +567,10 @@
     "slotName": "生産",
     "skillName": "銅採掘の達人",
     "badges": [
-      {"class": "badge-produce", "text": "生産"}
+      {
+        "class": "badge-produce",
+        "text": "生産"
+      }
     ],
     "category": "生産",
     "detail": "名士を鉱山場に任命すると、その建築の資源生産速度+20%"
@@ -413,8 +583,14 @@
     "slotName": "戦闘",
     "skillName": "行け、上等馬",
     "badges": [
-      {"class": "badge-attack", "text": "攻撃"},
-      {"class": "badge-buff", "text": "スキルダメバフ"}
+      {
+        "class": "badge-attack",
+        "text": "攻撃"
+      },
+      {
+        "class": "badge-buff",
+        "text": "スキルダメバフ"
+      }
     ],
     "category": "攻撃 バフ",
     "detail": "25%発動: 敵に140%ダメ / 30%で上等馬を率いスキルダメ+50%"
@@ -427,7 +603,10 @@
     "slotName": "生産",
     "skillName": "畜産の達人",
     "badges": [
-      {"class": "badge-produce", "text": "生産"}
+      {
+        "class": "badge-produce",
+        "text": "生産"
+      }
     ],
     "category": "生産",
     "detail": "名士を牧場に任命すると、その建築の資源生産速度+20%"
@@ -440,8 +619,14 @@
     "slotName": "戦闘",
     "skillName": "一発お見舞い",
     "badges": [
-      {"class": "badge-attack", "text": "攻撃"},
-      {"class": "badge-special", "text": "HP回復"}
+      {
+        "class": "badge-attack",
+        "text": "攻撃"
+      },
+      {
+        "class": "badge-special",
+        "text": "HP回復"
+      }
     ],
     "category": "攻撃 回復",
     "detail": "25%発動: 敵に140%ダメ / 味方最大HP10%回復"
@@ -454,7 +639,10 @@
     "slotName": "生産",
     "skillName": "火器の達人",
     "badges": [
-      {"class": "badge-produce", "text": "生産"}
+      {
+        "class": "badge-produce",
+        "text": "生産"
+      }
     ],
     "category": "生産",
     "detail": "名士を火器屋に任命すると、その建築の資源生産速度+20%"
@@ -467,8 +655,14 @@
     "slotName": "戦闘",
     "skillName": "苦胆攻撃",
     "badges": [
-      {"class": "badge-attack", "text": "攻撃"},
-      {"class": "badge-buff", "text": "ダメバフ"}
+      {
+        "class": "badge-attack",
+        "text": "攻撃"
+      },
+      {
+        "class": "badge-buff",
+        "text": "ダメバフ"
+      }
     ],
     "category": "攻撃 バフ",
     "detail": "25%発動: 敵に160%ダメ / 味方忍耐力上昇により体力を20%失うごとにダメバフ+20%"
@@ -481,7 +675,10 @@
     "slotName": "生産",
     "skillName": "製茶の達人",
     "badges": [
-      {"class": "badge-produce", "text": "生産"}
+      {
+        "class": "badge-produce",
+        "text": "生産"
+      }
     ],
     "category": "生産",
     "detail": "名士を茶園に任命すると、その建築の資源生産速度+20%"
@@ -494,8 +691,14 @@
     "slotName": "戦闘",
     "skillName": "千里の駿馬",
     "badges": [
-      {"class": "badge-attack", "text": "攻撃"},
-      {"class": "badge-buff", "text": "ダメバフ"}
+      {
+        "class": "badge-attack",
+        "text": "攻撃"
+      },
+      {
+        "class": "badge-buff",
+        "text": "ダメバフ"
+      }
     ],
     "category": "攻撃 バフ",
     "detail": "25%発動: 敵に140%ダメ / 20%のダメバフ付与"
@@ -508,10 +711,12 @@
     "slotName": "生産",
     "skillName": "畜産の達人",
     "badges": [
-      {"class": "badge-produce", "text": "生産"}
+      {
+        "class": "badge-produce",
+        "text": "生産"
+      }
     ],
     "category": "生産",
     "detail": "名士を牧場に任命すると、その建築の資源生産速度+20%"
   }
-
 ]
